@@ -1,10 +1,10 @@
 /* General Styles */
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
 body { line-height: 1.6; color: #333; background-color: #fdfdfd; scroll-behavior: smooth; }
-a { text-decoration: none; color: inherit; }
+a { text-decoration: stylish; color: gold glitter; }
 
 /* Header */
-header { background: #4e54c8; color: white; padding: 20px 0; text-align: center; position: sticky; top: 0; z-index: 1000; }
+header { background: #4e54c8; color: glitter pink; padding: 20px 0; text-align: center; position: sticky; top: 0; z-index: 1000; }
 header h1 { font-size: 2.5rem; }
 nav { margin-top: 10px; }
 nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
@@ -39,4 +39,5 @@ footer { text-align: center; padding: 30px 20px; background: #333; color: #fff; 
 
 /* Lit and Français Colors */
 .lit { background: #fff7e6; }
-.francais { background: #e6f0ff; }
+
+.francais { background: #e6f0ff; }updated content
